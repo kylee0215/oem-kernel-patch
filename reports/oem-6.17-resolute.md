@@ -1,28 +1,24 @@
 # Kernel-Team Email Check — oem-6.17-resolute
 
-_Generated: 2026-11-01 01:10:00 UTC_
+_Generated: 2026-12-01 11:50:58 UTC_
 
 **Source:** https://kernel.ubuntu.com/oem-delta/dev/oem-6.17-resolute.html
 
 **Checked against:** last 3 month(s) of kernel-team archives
 
-**Summary:** 7 found, 5 not found · 1 ready to apply (ACK'd with ≥2 ACKs)
-
-## Ready to apply (≥2 ACKs)
-
-- `0f380e30f69f` ACK/CMNT*2 — ASoC: Add a component fixup_controls callback
+**Summary:** 0 found, 12 not found · 0 ready to apply (ACK'd with ≥2 ACKs)
 
 ## All checked commits
 
 | Hash | Subject | Public bug | Private bug | Emailed? | Version | Match | Link | Found In | Signed-off-by |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `38573fd563ab` | ASoC: SDCA: Move kcontrol search out of IRQ | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | sent | v6 | 100% | [email](https://lists.ubuntu.com/archives/kernel-team/2026-September/172066.html) | September 2026 | Chris |
-| `d9db0ad11c05` | ASoC: SDCA: Switch to fixup_controls callback for IRQ registration | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | sent | v6 | 100% | [email](https://lists.ubuntu.com/archives/kernel-team/2026-September/172065.html) | September 2026 | Chris |
-| `0f380e30f69f` | ASoC: Add a component fixup_controls callback | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | ACK/CMNT*2 | v8 | 100% | [email](https://lists.ubuntu.com/archives/kernel-team/2026-September/172446.html) | September 2026 | Chris |
-| `38cf850fdb21` | ASoC: SDCA: Populate IRQ data earlier | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | sent | v6 | 100% | [email](https://lists.ubuntu.com/archives/kernel-team/2026-September/172063.html) | September 2026 | Chris |
-| `ef19b0a3e699` | ASoC: SDCA: Remove devm from primary IRQ cleanup | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | NACK | v6 | 100% | [email](https://lists.ubuntu.com/archives/kernel-team/2026-September/172156.html) | September 2026 | Chris |
-| `71959b21f984` | ASoC: SDCA: Add sdca_irq_cleanup_late() | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | sent | v6 | 100% | [email](https://lists.ubuntu.com/archives/kernel-team/2026-September/172060.html) | September 2026 | Chris |
-| `b2e62a968554` | ASoC: SDCA: Rename sdca_irq_allocate() to include devm | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | sent | v6 | 100% | [email](https://lists.ubuntu.com/archives/kernel-team/2026-September/172059.html) | September 2026 | Chris |
+| `38573fd563ab` | ASoC: SDCA: Move kcontrol search out of IRQ | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | No | - | - | - | - | Chris |
+| `d9db0ad11c05` | ASoC: SDCA: Switch to fixup_controls callback for IRQ registration | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | No | - | - | - | - | Chris |
+| `0f380e30f69f` | ASoC: Add a component fixup_controls callback | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | No | - | - | - | - | Chris |
+| `38cf850fdb21` | ASoC: SDCA: Populate IRQ data earlier | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | No | - | - | - | - | Chris |
+| `ef19b0a3e699` | ASoC: SDCA: Remove devm from primary IRQ cleanup | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | No | - | - | - | - | Chris |
+| `71959b21f984` | ASoC: SDCA: Add sdca_irq_cleanup_late() | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | No | - | - | - | - | Chris |
+| `b2e62a968554` | ASoC: SDCA: Rename sdca_irq_allocate() to include devm | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | No | - | - | - | - | Chris |
 | `a5979f4d88c1` | ASoC: SDCA: Correct kernel doc for sdca_irq_cleanup() | [2163215](https://bugs.launchpad.net/bugs/2163215) | [cpl-325](https://warthogs.atlassian.net/browse/cpl-325) | No | - | - | - | - | Chris |
 | `faad731a9dd9` | UBUNTU: SAUCE: wifi: ath12k: avoid MHI deinit during suspend | [2160183](https://bugs.launchpad.net/bugs/2160183) | - | No | - | - | - | - | ChunAn,Kuan-Ying |
 | `8acc4006b129` | UBUNTU: SAUCE: tools: clamp sizeof in perf_cpu_map__merge | [2132312](https://bugs.launchpad.net/bugs/2132312) | - | No | - | - | - | - | Stefan |
